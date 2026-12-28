@@ -1,3 +1,10 @@
+> **English summary (Minyeong Ahn)**
+> - **AI callbacks:** the API responds right away and receives the generated resume through a callback.
+> - **Race condition:** a pessimistic lock and a status recheck stop the timeout job from overwriting successful results.
+> - **Three servers:** Redis Pub/Sub sends each interview question only to the server the user is connected to.
+> - **MongoDB:** redesigned chat messages as documents with indexes. Teammates handled the data migration.
+> - **React:** resume preview, PDF download and voice recording.
+
 # 개발 기여 내역 (안민영)
 
 - **기여자**: 안민영(Zero) @minzer01
